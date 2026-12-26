@@ -1,0 +1,26 @@
+# Landing page settings for the apppage engine (merged onto its config/engine.yml).
+# Translatable strings live in i18n/<lang>.yml.
+
+title: Kedzie
+# Assumed address, nothing is deployed yet. Keep it in step with site.url in engrossify.yaml.
+url: "https://kedzie.manzari.dev"
+
+# First entry is the default language, served at "/".
+languages: [en]
+
+# Download channels. With none set the buttons read "Coming soon". Once the
+# store listings are live, set these and rewrite cta.subtitle in i18n/en.yml.
+# firefox_url: ""
+# chrome_url: ""
+# Adds a button and a footer link.
+source_url: "https://github.com/manzari/kedzie"
+contact_email: "mail@manzari.dev"
+
+# Impressum
+company:
+  name: "Marco Manzari"
+  address1: "c/o COCENTER"
+  address2: "Koppoldstr. 1"
+  city: "Aichach"
+  zip: "86551"
+  phone: "+49 30 55570662"

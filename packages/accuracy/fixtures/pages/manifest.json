@@ -1,0 +1,941 @@
+{
+  "entries": [
+    {
+      "file": "sciencedirect-1.html",
+      "platform": "ScienceDirect",
+      "doi": "10.1016/j.softx.2015.06.001",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S2352711015000059",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "SoftwareX",
+      "expectedIssns": [
+        "2352-7110"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "sciencedirect-2.html",
+      "platform": "ScienceDirect",
+      "doi": "10.1016/j.jbusres.2019.07.039",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0148296319304564",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of Business Research",
+      "expectedIssns": [
+        "0148-2963"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "springerlink-1.html",
+      "platform": "SpringerLink",
+      "doi": "10.1007/s11263-015-0816-y",
+      "url": "http://link.springer.com/10.1007/s11263-015-0816-y",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "International Journal of Computer Vision",
+      "expectedIssns": [
+        "0920-5691",
+        "1573-1405"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "springerlink-2.html",
+      "platform": "SpringerLink",
+      "doi": "10.1007/s11747-014-0403-8",
+      "url": "http://link.springer.com/10.1007/s11747-014-0403-8",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of the Academy of Marketing Science",
+      "expectedIssns": [
+        "0092-0703",
+        "1552-7824"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "nature-1.html",
+      "platform": "Nature Portfolio",
+      "doi": "10.1038/nature14539",
+      "url": "https://www.nature.com/articles/nature14539",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Nature",
+      "expectedIssns": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "status": "missing",
+      "reason": "not redistributable: the page is under publisher copyright, so the saved copy is kept out of the public repository",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "nature-2.html",
+      "platform": "Nature Portfolio",
+      "doi": "10.1038/s41586-020-2649-2",
+      "url": "https://www.nature.com/articles/s41586-020-2649-2",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Nature",
+      "expectedIssns": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "status": "missing",
+      "reason": "not redistributable: the page is under publisher copyright, so the saved copy is kept out of the public repository",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "wiley-1.html",
+      "platform": "Wiley Online Library",
+      "doi": "10.1002/ijc.29210",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ijc.29210",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "International Journal of Cancer",
+      "expectedIssns": [
+        "0020-7136",
+        "1097-0215"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Wiley"
+    },
+    {
+      "file": "wiley-2.html",
+      "platform": "Wiley Online Library",
+      "doi": "10.1111/j.2041-210x.2012.00261.x",
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/j.2041-210x.2012.00261.x",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Methods in Ecology and Evolution",
+      "expectedIssns": [
+        "2041-210X",
+        "2041-210X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Wiley"
+    },
+    {
+      "file": "tandf-1.html",
+      "platform": "Taylor & Francis Online",
+      "doi": "10.1080/01621459.1952.10483441",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/01621459.1952.10483441",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of the American Statistical Association",
+      "expectedIssns": [
+        "0162-1459",
+        "1537-274X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Informa UK Limited"
+    },
+    {
+      "file": "tandf-2.html",
+      "platform": "Taylor & Francis Online",
+      "doi": "10.1191/1478088706qp063oa",
+      "url": "https://www.tandfonline.com/doi/full/10.1191/1478088706qp063oa",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Qualitative Research in Psychology",
+      "expectedIssns": [
+        "1478-0887",
+        "1478-0895"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Informa UK Limited"
+    },
+    {
+      "file": "sage-1.html",
+      "platform": "SAGE Journals",
+      "doi": "10.1177/0956797611417632",
+      "url": "https://journals.sagepub.com/doi/10.1177/0956797611417632",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Psychological Science",
+      "expectedIssns": [
+        "0956-7976",
+        "1467-9280"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "SAGE Publications"
+    },
+    {
+      "file": "sage-2.html",
+      "platform": "SAGE Journals",
+      "doi": "10.1177/0049124103262065",
+      "url": "https://journals.sagepub.com/doi/10.1177/0049124103262065",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Sociological Methods &amp; Research",
+      "expectedIssns": [
+        "0049-1241",
+        "1552-8294"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "SAGE Publications"
+    },
+    {
+      "file": "oup-1.html",
+      "platform": "Oxford Academic",
+      "doi": "10.1093/bioinformatics/btu170",
+      "url": "https://academic.oup.com/bioinformatics/article/30/15/2114/2390096",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Bioinformatics",
+      "expectedIssns": [
+        "1367-4811",
+        "1367-4803"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Oxford University Press (OUP)"
+    },
+    {
+      "file": "oup-2.html",
+      "platform": "Oxford Academic",
+      "doi": "10.1093/molbev/mst010",
+      "url": "https://academic.oup.com/mbe/article-lookup/doi/10.1093/molbev/mst010",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Molecular Biology and Evolution",
+      "expectedIssns": [
+        "0737-4038",
+        "1537-1719"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Oxford University Press (OUP)"
+    },
+    {
+      "file": "cambridge-1.html",
+      "platform": "Cambridge Core",
+      "doi": "10.1017/s0140525x0999152x",
+      "url": "https://www.cambridge.org/core/product/identifier/S0140525X0999152X/type/journal_article",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Behavioral and Brain Sciences",
+      "expectedIssns": [
+        "0140-525X",
+        "1469-1825"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Cambridge University Press (CUP)"
+    },
+    {
+      "file": "cambridge-2.html",
+      "platform": "Cambridge Core",
+      "doi": "10.1017/s0033291712001043",
+      "url": "https://www.cambridge.org/core/product/identifier/S0033291712001043/type/journal_article",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Psychological Medicine",
+      "expectedIssns": [
+        "0033-2917",
+        "1469-8978"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Cambridge University Press (CUP)"
+    },
+    {
+      "file": "ieee-1.html",
+      "platform": "IEEE Xplore",
+      "doi": "10.1109/5.726791",
+      "url": "http://ieeexplore.ieee.org/document/726791/",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Proceedings of the IEEE",
+      "expectedIssns": [
+        "0018-9219"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 202; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+    },
+    {
+      "file": "ieee-2.html",
+      "platform": "IEEE Xplore",
+      "doi": "10.1109/tpami.2016.2577031",
+      "url": "https://ieeexplore.ieee.org/document/7485869/",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "expectedIssns": [
+        "0162-8828",
+        "2160-9292",
+        "1939-3539"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 202; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)"
+    },
+    {
+      "file": "acs-1.html",
+      "platform": "ACS Publications",
+      "doi": "10.1021/ja3091438",
+      "url": "https://pubs.acs.org/doi/10.1021/ja3091438",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of the American Chemical Society",
+      "expectedIssns": [
+        "0002-7863",
+        "1520-5126"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Chemical Society (ACS)"
+    },
+    {
+      "file": "acs-2.html",
+      "platform": "ACS Publications",
+      "doi": "10.1021/acs.jctc.5b00255",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jctc.5b00255",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of Chemical Theory and Computation",
+      "expectedIssns": [
+        "1549-9618",
+        "1549-9626"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Chemical Society (ACS)"
+    },
+    {
+      "file": "rsc-1.html",
+      "platform": "Royal Society of Chemistry",
+      "doi": "10.1039/c1cs15060j",
+      "url": "https://pubs.rsc.org/cs/article/41/2/797-828/1243216",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Chemical Society Reviews",
+      "expectedIssns": [
+        "0306-0012",
+        "1460-4744"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Royal Society of Chemistry (RSC)"
+    },
+    {
+      "file": "rsc-2.html",
+      "platform": "Royal Society of Chemistry",
+      "doi": "10.1039/c6cs00328a",
+      "url": "https://pubs.rsc.org/cs/article/46/2/337-365/1224429",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Chemical Society Reviews",
+      "expectedIssns": [
+        "0306-0012",
+        "1460-4744"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Royal Society of Chemistry (RSC)"
+    },
+    {
+      "file": "plos-1.html",
+      "platform": "PLOS",
+      "doi": "10.1371/journal.pmed.0020124",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "fetchedVia": "live",
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "PLoS Medicine",
+      "expectedIssns": [
+        "1549-1676"
+      ],
+      "status": "ok",
+      "reason": "",
+      "publisher": "Public Library of Science (PLoS)",
+      "bytes": 133103
+    },
+    {
+      "file": "plos-2.html",
+      "platform": "PLOS",
+      "doi": "10.1371/journal.pone.0000308",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000308",
+      "fetchedVia": "live",
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "PLoS ONE",
+      "expectedIssns": [
+        "1932-6203"
+      ],
+      "status": "ok",
+      "reason": "",
+      "publisher": "Public Library of Science (PLoS)",
+      "bytes": 122102
+    },
+    {
+      "file": "mdpi-1.html",
+      "platform": "MDPI",
+      "doi": null,
+      "url": null,
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": null,
+      "expectedIssns": [],
+      "status": "missing",
+      "reason": "Crossref has no record for 10.3390/nu12020001"
+    },
+    {
+      "file": "mdpi-2.html",
+      "platform": "MDPI",
+      "doi": "10.3390/ijerph17010001",
+      "url": "https://www.mdpi.com/1660-4601/17/1/1",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "International Journal of Environmental Research and Public Health",
+      "expectedIssns": [
+        "1660-4601"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "MDPI AG"
+    },
+    {
+      "file": "frontiers-1.html",
+      "platform": "Frontiers",
+      "doi": "10.3389/fpsyg.2013.00863",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00863/full",
+      "fetchedVia": "live",
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Frontiers in Psychology",
+      "expectedIssns": [
+        "1664-1078"
+      ],
+      "status": "ok",
+      "reason": "",
+      "publisher": "Frontiers Media SA",
+      "bytes": 244822
+    },
+    {
+      "file": "frontiers-2.html",
+      "platform": "Frontiers",
+      "doi": "10.3389/fnins.2013.00267",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2013.00267/full",
+      "fetchedVia": "live",
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Frontiers in Neuroscience",
+      "expectedIssns": [
+        "1662-453X"
+      ],
+      "status": "ok",
+      "reason": "",
+      "publisher": "Frontiers Media SA",
+      "bytes": 294382
+    },
+    {
+      "file": "bmc-1.html",
+      "platform": "BMC (Springer Nature)",
+      "doi": "10.1186/s13059-014-0550-8",
+      "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Genome Biology",
+      "expectedIssns": [
+        "1474-760X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "bmc-2.html",
+      "platform": "BMC (Springer Nature)",
+      "doi": "10.1186/1471-2105-10-421",
+      "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-10-421",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "BMC Bioinformatics",
+      "expectedIssns": [
+        "1471-2105"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+      "file": "jama-1.html",
+      "platform": "JAMA Network",
+      "doi": "10.1001/jama.2020.1585",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2761044",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "JAMA",
+      "expectedIssns": [
+        "0098-7484"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Medical Association (AMA)"
+    },
+    {
+      "file": "jama-2.html",
+      "platform": "JAMA Network",
+      "doi": "10.1001/jama.2016.0287",
+      "url": "http://jama.jamanetwork.com/article.aspx?doi=10.1001/jama.2016.0287",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "JAMA",
+      "expectedIssns": [
+        "0098-7484"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Medical Association (AMA)"
+    },
+    {
+      "file": "nejm-1.html",
+      "platform": "NEJM",
+      "doi": "10.1056/nejmoa2001017",
+      "url": "http://www.nejm.org/doi/10.1056/NEJMoa2001017",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "New England Journal of Medicine",
+      "expectedIssns": [
+        "0028-4793",
+        "1533-4406"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Massachusetts Medical Society"
+    },
+    {
+      "file": "nejm-2.html",
+      "platform": "NEJM",
+      "doi": "10.1056/nejmoa2034577",
+      "url": "http://www.nejm.org/doi/10.1056/NEJMoa2034577",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "New England Journal of Medicine",
+      "expectedIssns": [
+        "0028-4793",
+        "1533-4406"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Massachusetts Medical Society"
+    },
+    {
+      "file": "bmj-1.html",
+      "platform": "BMJ",
+      "doi": "10.1136/bmj.n71",
+      "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.n71",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "BMJ",
+      "expectedIssns": [
+        "1756-1833"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "BMJ"
+    },
+    {
+      "file": "bmj-2.html",
+      "platform": "BMJ",
+      "doi": "10.1136/bmj.n160",
+      "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.n160",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "BMJ",
+      "expectedIssns": [
+        "1756-1833"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "BMJ"
+    },
+    {
+      "file": "lancet-1.html",
+      "platform": "The Lancet",
+      "doi": "10.1016/s0140-6736(20)30183-5",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673620301835",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "The Lancet",
+      "expectedIssns": [
+        "0140-6736"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "lancet-2.html",
+      "platform": "The Lancet",
+      "doi": "10.1016/s0140-6736(20)30566-3",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673620305663",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "The Lancet",
+      "expectedIssns": [
+        "0140-6736"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "science-1.html",
+      "platform": "Science (AAAS)",
+      "doi": "10.1126/science.aac4716",
+      "url": "https://www.science.org/doi/10.1126/science.aac4716",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Science",
+      "expectedIssns": [
+        "0036-8075",
+        "1095-9203"
+      ],
+      "status": "missing",
+      "reason": "commoncrawl: CDX index errors (8, e.g. HTTP 504), result inconclusive; live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Association for the Advancement of Science (AAAS)"
+    },
+    {
+      "file": "science-2.html",
+      "platform": "Science (AAAS)",
+      "doi": "10.1126/science.1225829",
+      "url": "https://www.science.org/doi/10.1126/science.1225829",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Science",
+      "expectedIssns": [
+        "0036-8075",
+        "1095-9203"
+      ],
+      "status": "missing",
+      "reason": "commoncrawl: CDX index errors (8, e.g. HTTP 504), result inconclusive; live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Association for the Advancement of Science (AAAS)"
+    },
+    {
+      "file": "pnas-1.html",
+      "platform": "PNAS",
+      "doi": "10.1073/pnas.0506580102",
+      "url": "https://pnas.org/doi/full/10.1073/pnas.0506580102",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Proceedings of the National Academy of Sciences",
+      "expectedIssns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "National Academy of Sciences"
+    },
+    {
+      "file": "pnas-2.html",
+      "platform": "PNAS",
+      "doi": "10.1073/pnas.1118373109",
+      "url": "https://pnas.org/doi/full/10.1073/pnas.1118373109",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Proceedings of the National Academy of Sciences",
+      "expectedIssns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "National Academy of Sciences"
+    },
+    {
+      "file": "iop-1.html",
+      "platform": "IOP Publishing",
+      "doi": "10.1088/1361-648x/aa8f79",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-648X/aa8f79",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Journal of Physics: Condensed Matter",
+      "expectedIssns": [
+        "0953-8984",
+        "1361-648X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "IOP Publishing"
+    },
+    {
+      "file": "iop-2.html",
+      "platform": "IOP Publishing",
+      "doi": "10.1088/1674-1137/38/9/090001",
+      "url": "https://iopscience.iop.org/article/10.1088/1674-1137/38/9/090001",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Chinese Physics C",
+      "expectedIssns": [
+        "1674-1137",
+        "2058-6132"
+      ],
+      "status": "missing",
+      "reason": "not redistributable: the page is under publisher copyright, so the saved copy is kept out of the public repository",
+      "publisher": "IOP Publishing"
+    },
+    {
+      "file": "aps-1.html",
+      "platform": "APS Physics",
+      "doi": "10.1103/physrevlett.116.061102",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevLett.116.061102",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Physical Review Letters",
+      "expectedIssns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Physical Society (APS)"
+    },
+    {
+      "file": "aps-2.html",
+      "platform": "APS Physics",
+      "doi": "10.1103/physrevb.54.11169",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevB.54.11169",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Physical Review B",
+      "expectedIssns": [
+        "0163-1829",
+        "1095-3795"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "American Physical Society (APS)"
+    },
+    {
+      "file": "acm-1.html",
+      "platform": "ACM Digital Library",
+      "doi": "10.1145/1327452.1327492",
+      "url": "https://dl.acm.org/doi/10.1145/1327452.1327492",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Communications of the ACM",
+      "expectedIssns": [
+        "0001-0782",
+        "1557-7317"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Association for Computing Machinery (ACM)"
+    },
+    {
+      "file": "acm-2.html",
+      "platform": "ACM Digital Library",
+      "doi": "10.1145/2939672.2939785",
+      "url": "https://dl.acm.org/doi/10.1145/2939672.2939785",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "expectedIssns": [],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "ACM"
+    },
+    {
+      "file": "degruyter-1.html",
+      "platform": "De Gruyter",
+      "doi": "10.1515/pac-2014-1117",
+      "url": "https://www.degruyter.com/document/doi/10.1515/pac-2014-1117/html",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Pure and Applied Chemistry",
+      "expectedIssns": [
+        "1365-3075",
+        "0033-4545"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 202; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Walter de Gruyter GmbH"
+    },
+    {
+      "file": "degruyter-2.html",
+      "platform": "De Gruyter",
+      "doi": "10.1515/zkri-2014-1737",
+      "url": "https://www.degruyter.com/document/doi/10.1515/zkri-2014-1737/html",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Zeitschrift für Kristallographie - Crystalline Materials",
+      "expectedIssns": [
+        "2196-7105",
+        "2194-4946"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 202; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Walter de Gruyter GmbH"
+    },
+    {
+      "file": "emerald-1.html",
+      "platform": "Emerald Insight",
+      "doi": "10.1108/ebr-11-2018-0203",
+      "url": "http://www.emerald.com/ebr/article/31/1/2-24/50197",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "European Business Review",
+      "expectedIssns": [
+        "0955-534X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Emerald"
+    },
+    {
+      "file": "emerald-2.html",
+      "platform": "Emerald Insight",
+      "doi": "10.1108/ebr-10-2013-0128",
+      "url": "http://www.emerald.com/ebr/article/26/2/106-121/84113",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "European Business Review",
+      "expectedIssns": [
+        "0955-534X"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Emerald"
+    },
+    {
+      "file": "karger-1.html",
+      "platform": "Karger",
+      "doi": "10.1159/000339789",
+      "url": "https://karger.com/article/doi/10.1159/000339789",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Nephron Clinical Practice",
+      "expectedIssns": [
+        "1660-2110"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "S. Karger AG"
+    },
+    {
+      "file": "karger-2.html",
+      "platform": "Karger",
+      "doi": "10.1159/000376585",
+      "url": "https://karger.com/article/doi/10.1159/000376585",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Psychotherapy and Psychosomatics",
+      "expectedIssns": [
+        "0033-3190",
+        "1423-0348"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "S. Karger AG"
+    },
+    {
+      "file": "thieme-1.html",
+      "platform": "Thieme Connect",
+      "doi": "10.1055/s-0035-1555115",
+      "url": "http://www.thieme-connect.de/DOI/DOI?10.1055/s-0035-1555115",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Seminars in Hearing",
+      "expectedIssns": [
+        "0734-0451",
+        "1098-8955"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Georg Thieme Verlag KG"
+    },
+    {
+      "file": "thieme-2.html",
+      "platform": "Thieme Connect",
+      "doi": "10.1055/s-0034-1392882",
+      "url": "http://www.thieme-connect.de/DOI/DOI?10.1055/s-0034-1392882",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Endoscopy",
+      "expectedIssns": [
+        "0013-726X",
+        "1438-8812"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Georg Thieme Verlag KG"
+    },
+    {
+      "file": "cell-1.html",
+      "platform": "Cell Press",
+      "doi": "10.1016/j.cell.2020.02.052",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867420302294",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Cell",
+      "expectedIssns": [
+        "0092-8674"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "cell-2.html",
+      "platform": "Cell Press",
+      "doi": "10.1016/j.cell.2011.02.013",
+      "url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867411001279",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Cell",
+      "expectedIssns": [
+        "0092-8674"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 200; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Elsevier BV"
+    },
+    {
+      "file": "annualreviews-1.html",
+      "platform": "Annual Reviews",
+      "doi": "10.1146/annurev-psych-120710-100452",
+      "url": "https://www.annualreviews.org/doi/10.1146/annurev-psych-120710-100452",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Annual Review of Psychology",
+      "expectedIssns": [
+        "0066-4308",
+        "1545-2085"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Annual Reviews"
+    },
+    {
+      "file": "annualreviews-2.html",
+      "platform": "Annual Reviews",
+      "doi": "10.1146/annurev-cellbio-101512-122326",
+      "url": "https://www.annualreviews.org/doi/10.1146/annurev-cellbio-101512-122326",
+      "fetchedVia": null,
+      "fetchDate": "2026-11-10",
+      "expectedJournal": "Annual Review of Cell and Developmental Biology",
+      "expectedIssns": [
+        "1081-0706",
+        "1530-8995"
+      ],
+      "status": "missing",
+      "reason": "live: HTTP 403; wayback replay refused with HTTP 429 from this host (rerun scripts/fetch-fixtures.mjs --missing later)",
+      "publisher": "Annual Reviews"
+    }
+  ]
+}

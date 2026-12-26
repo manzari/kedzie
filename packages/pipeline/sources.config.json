@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "doaj": {
+      "enabled": true
+    },
+    "medline": {
+      "enabled": true
+    },
+    "retraction-watch": {
+      "enabled": true
+    },
+    "hijacked": {
+      "enabled": false,
+      "csvPath": ""
+    },
+    "bealls": {
+      "enabled": false
+    },
+    "kscien": {
+      "enabled": false,
+      "csvPath": ""
+    },
+    "spj": {
+      "enabled": false
+    }
+  },
+  "local": [],
+  "overridesPath": "overrides.json"
+}

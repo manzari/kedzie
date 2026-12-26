@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Run a command in a Node container with the repo mounted at /repo, cwd preserved.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REL="$(realpath --relative-to="$ROOT" "$PWD")"
+case "$REL" in ..*) REL=. ;; esac
+IMAGE="${DNODE_IMAGE:-node:24}"
+mkdir -p "$ROOT/.cache/npm"
+TTY=(); [ -t 0 ] && [ -t 1 ] && TTY=(-t)
+EXTRA=()
+[ -n "${DNODE_PORTS:-}" ] && for p in $DNODE_PORTS; do EXTRA+=(-p "$p"); done
+[ -n "${DNODE_ENV_FILE:-}" ] && EXTRA+=(--env-file "$DNODE_ENV_FILE")
+exec docker run --rm -i "${TTY[@]}" --init --user "$(id -u):$(id -g)" \
+  -e HOME=/tmp -e npm_config_cache=/repo/.cache/npm -e npm_config_update_notifier=false -e CI=1 \
+  --network "${DNODE_NETWORK:-bridge}" "${EXTRA[@]}" \
+  -v "$ROOT":/repo -w "/repo/$REL" "$IMAGE" "$@"

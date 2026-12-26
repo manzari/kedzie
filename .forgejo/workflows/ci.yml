@@ -1,0 +1,43 @@
+# Unit tests per package, extension build with Firefox lint, Chromium e2e on the sample index.
+# Not here: e2e:real (needs the pipeline index), e2e:firefox (needs the local Firefox image), accuracy (needs fixtures and network).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    container: node:24
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npx tsc -p tsconfig.json && npm test
+        working-directory: packages/core
+
+  pipeline:
+    runs-on: ubuntu-latest
+    container: node:24
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npx tsc -p tsconfig.json && npm test
+        working-directory: packages/pipeline
+
+  extension:
+    runs-on: ubuntu-latest
+    container: node:24
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npx tsc -p tsconfig.json && npm test
+        working-directory: packages/extension
+      - run: NO_ZIP=1 npm run build && npx web-ext lint --source-dir dist/firefox
+        working-directory: packages/extension
+
+  e2e-chromium:
+    runs-on: ubuntu-latest
+    container: mcr.microsoft.com/playwright:v1.64.1-noble
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npm run e2e
+        working-directory: packages/extension

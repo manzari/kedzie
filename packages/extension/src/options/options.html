@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kedzie settings</title>
+    <link rel="stylesheet" href="../theme.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Kedzie settings</h1>
+      <p id="status" class="muted" role="status"></p>
+
+      <section aria-labelledby="h-sources">
+        <h2 id="h-sources">Sources</h2>
+        <p class="muted">Each source is a list with its own date and licence. Switch off any you do not want to use.</p>
+        <ul id="sources" class="sources"></ul>
+      </section>
+
+      <section aria-labelledby="h-network">
+        <h2 id="h-network">Network</h2>
+        <label class="check"><input type="checkbox" id="offline" /> Offline mode: make no network requests at all</label>
+        <p class="muted">DOI-only citations then stay unresolved and are shown as pending.</p>
+      </section>
+
+      <section aria-labelledby="h-scan">
+        <h2 id="h-scan">Citation scanning</h2>
+        <fieldset>
+          <legend class="visually-hidden">Scan mode</legend>
+          <label class="check"><input type="radio" name="scan" value="off" /> Off</label>
+          <label class="check"><input type="radio" name="scan" value="on-demand" /> On demand: only when you press “Scan citations”</label>
+          <label class="check"><input type="radio" name="scan" value="auto" /> Automatic: scan every page (asks for access to all sites)</label>
+        </fieldset>
+        <p id="scan-note" class="muted" role="status"></p>
+        <label class="check"><input type="checkbox" id="freetext" /> Match citations without a DOI by their text (sends the citation text to Crossref)</label>
+      </section>
+
+      <section aria-labelledby="h-index">
+        <h2 id="h-index">List data</h2>
+        <p id="index-info"></p>
+        <button type="button" id="refresh">Check for updates</button>
+      </section>
+
+      <section aria-labelledby="h-privacy">
+        <h2 id="h-privacy">Privacy: what leaves your browser</h2>
+        <ul id="privacy"></ul>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

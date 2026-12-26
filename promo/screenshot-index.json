@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "builtAt": "2026-11-01T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "doaj",
+      "name": "DOAJ",
+      "kind": "whitelist",
+      "level": "journal",
+      "date": "2026-11-01",
+      "dateLabel": "1 Nov 2026",
+      "url": "https://doaj.org",
+      "licence": "CC0 (sample subset)",
+      "redistributable": true,
+      "defaultEnabled": true,
+      "entryCount": 2
+    },
+    {
+      "id": "medline",
+      "name": "MEDLINE",
+      "kind": "whitelist",
+      "level": "journal",
+      "date": "2026-11-01",
+      "dateLabel": "1 Nov 2026",
+      "url": "https://www.nlm.nih.gov/medline/",
+      "licence": "Public domain (sample subset)",
+      "redistributable": true,
+      "defaultEnabled": true,
+      "entryCount": 2
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch",
+      "kind": "notices",
+      "level": "article",
+      "date": "2026-11-01",
+      "dateLabel": "1 Nov 2026",
+      "url": "https://retractionwatch.com",
+      "licence": "Sample test data with invented DOIs",
+      "redistributable": true,
+      "defaultEnabled": true,
+      "entryCount": 2
+    },
+    {
+      "id": "local-sample-blacklist",
+      "name": "Example blacklist",
+      "kind": "blacklist",
+      "level": "mixed",
+      "date": "2026-11-01",
+      "dateLabel": "1 Nov 2026",
+      "url": "https://example.test/blacklist",
+      "licence": "Invented entries for screenshots",
+      "redistributable": true,
+      "defaultEnabled": true,
+      "entryCount": 3
+    },
+    {
+      "id": "local-sample-whitelist",
+      "name": "Example whitelist",
+      "kind": "whitelist",
+      "level": "journal",
+      "date": "2026-11-01",
+      "dateLabel": "1 Nov 2026",
+      "url": "https://example.test/whitelist",
+      "licence": "Invented entries for screenshots",
+      "redistributable": true,
+      "defaultEnabled": true,
+      "entryCount": 2
+    }
+  ],
+  "journals": [
+    {
+      "title": "PLOS ONE",
+      "issns": [
+        "1932-6203"
+      ],
+      "urls": [
+        "journals.plos.org/plosone"
+      ],
+      "sources": [
+        "doaj"
+      ]
+    },
+    {
+      "title": "eLife",
+      "issns": [
+        "2050-084X"
+      ],
+      "urls": [
+        "elifesciences.org"
+      ],
+      "sources": [
+        "doaj",
+        "medline"
+      ]
+    },
+    {
+      "title": "Nature",
+      "issns": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "urls": [
+        "nature.com/nature"
+      ],
+      "sources": [
+        "medline"
+      ]
+    },
+    {
+      "title": "Journal of Test Flagging",
+      "issns": [
+        "9000-0013"
+      ],
+      "urls": [
+        "journal-of-test-flagging.example"
+      ],
+      "publisher": 0,
+      "sources": [
+        "local-sample-blacklist"
+      ]
+    },
+    {
+      "title": "Journal of Test Disputes",
+      "issns": [
+        "9000-0021"
+      ],
+      "urls": [
+        "journal-of-test-disputes.example"
+      ],
+      "sources": [
+        "local-sample-blacklist",
+        "local-sample-whitelist"
+      ]
+    },
+    {
+      "title": "Journal of Example Studies",
+      "issns": [
+        "9000-0048"
+      ],
+      "urls": [
+        "journal-of-example-studies.example"
+      ],
+      "sources": [
+        "local-sample-whitelist"
+      ]
+    }
+  ],
+  "publishers": [
+    {
+      "name": "Invented Sample Publishing",
+      "urls": [
+        "invented-sample-publishing.example"
+      ],
+      "sources": [
+        "local-sample-blacklist"
+      ]
+    }
+  ],
+  "hijacked": [],
+  "notices": [
+    {
+      "source": "retraction-watch",
+      "rows": [
+        [
+          "10.5555/test.retracted.1",
+          "retraction",
+          "2021-03-04"
+        ],
+        [
+          "10.5555/test.concern.1",
+          "expression-of-concern",
+          "2022-01-10"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "en-US": "Shows which public lists a journal or reference appears on, such as DOAJ, MEDLINE and Retraction Watch, with each list's name and date. Pages are checked on your device; only DOIs, PubMed IDs and citation text go to Crossref and PubMed."
+  },
+  "categories": {
+    "firefox": ["other"]
+  },
+  "homepage": {
+    "en-US": "https://github.com/manzari/kedzie"
+  },
+  "support_email": {
+    "en-US": "mail@manzari.dev"
+  },
+  "description": {
+    "en-US": "Kedzie tells you which public lists a journal appears on, so you can see the evidence yourself.\n\nOpen a journal or article page and click the toolbar button. You get one of four results:\n\n- **Listed** in DOAJ or MEDLINE: the journal appears on that list.\n- **Flagged**: the article is recorded as retracted in the Retraction Watch database, or the journal, publisher or website appears on a blacklist. This version ships no blacklist, so only retractions are flagged.\n- **Disputed**: the journal appears on both a blacklist and a whitelist.\n- **Unknown**: the journal is on none of your enabled lists. This is a normal result; free lists miss many journals.\n\nEvery result names the list and its date. Kedzie reports what lists say. It does not rate journals, and it cannot say whether a particular paper is sound: a listed journal can still publish a weak paper.\n\n**Citations.** Press \"Scan citations\" to mark the references on a page that carry a DOI, a PubMed ID or a journal link. With free-text matching switched on, references without a DOI are matched by their text and marked \"matched by text\". Hover or focus a marker to see the sources.\n\n**Your control**\n\n- Switch each list on or off in Settings.\n- Offline mode makes no network requests at all.\n- By default the extension works only on the page you click it on. Automatic scanning is optional and asks for access to all sites.\n\n**Privacy.** The check of the open page runs on your device against a list stored in the extension. The page address is never sent. Only DOIs, PubMed IDs and, with free-text matching, citation text are sent, directly from your browser to Crossref and PubMed (NCBI) for journal details. There is no Kedzie server in between, so those services see your IP address. No account, no cookies, no analytics.\n\n**Lists in this version:** DOAJ, journals currently indexed in MEDLINE, Retraction Watch database. Found an error? Use \"Report an error\" in the popup or marker card.\n\nKedzie is an independent project, not affiliated with or endorsed by DOAJ, the National Library of Medicine, Retraction Watch or Crossref. Source code (MPL-2.0): https://github.com/manzari/kedzie"
+  },
+  "version": {
+    "license": "MPL-2.0",
+    "release_notes": {
+      "en-US": "First version on addons.mozilla.org."
+    },
+    "approval_notes": "No account or login is needed.\n\nTo test: open an article of a DOAJ-listed journal, for example https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124, and click the toolbar button: the popup reads \"Listed in ...\". On a Wikipedia article with references, click the button and press \"Scan citations\": a marker appears after each reference with a DOI. In Settings, \"Automatic: scan every page\" requests the optional <all_urls> permission.\n\nData: the page check is local. DOIs and PubMed IDs found on the page (and citation text only if the user enables free-text matching) are sent to api.crossref.org and eutils.ncbi.nlm.nih.gov; this is declared as data_collection_permissions.required = websiteContent. No remote code; no third-party libraries in the package.\n\nSource: the scripts are esbuild bundles (not minified) of the TypeScript in the attached source archive. Build steps are in BUILDING.md at the archive root: Node.js 24, then in packages/extension run `npm ci && npm run build` (with the variables from BUILD-ENV, if that file is not empty). data/index.json.gz is the gzip of packages/pipeline/out/index.json, a data file included in the archive."
+  }
+}

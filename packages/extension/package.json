@@ -1,0 +1,33 @@
+{
+  "name": "@kedzie/extension",
+  "version": "0.1.1",
+  "private": true,
+  "license": "MPL-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint:firefox": "web-ext lint --source-dir dist/firefox",
+    "e2e": "npm run build:e2e && playwright test -c e2e/playwright.config.ts extension.spec.ts a11y.spec.ts",
+    "build:e2e": "DIST_DIR=dist-e2e E2E=1 NO_ZIP=1 node scripts/build.mjs chrome",
+    "e2e:real": "E2E=1 NO_ZIP=1 INDEX_PATH=../pipeline/out/index.json DIST_DIR=dist/real-e2e node scripts/build.mjs chrome && E2E_EXT_DIR=dist/real-e2e/chrome playwright test -c e2e/playwright.config.ts citations.spec.ts",
+    "promo:shots": "E2E=1 NO_ZIP=1 INDEX_PATH=../../promo/screenshot-index.json DIST_DIR=dist/promo node scripts/build.mjs chrome && E2E_EXT_DIR=dist/promo/chrome playwright test -c e2e/playwright.config.ts promo.spec.ts",
+    "e2e:firefox": "DIST_DIR=dist-e2e E2E=1 NO_ZIP=1 node scripts/build.mjs firefox && node --test e2e/firefox/firefox.e2e.ts"
+  },
+  "dependencies": {
+    "@kedzie/core": "file:../core"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "1.64.1",
+    "@types/chrome": "^0.1.0",
+    "@types/selenium-webdriver": "^4.35.7",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.1.0",
+    "selenium-webdriver": "^4.51.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "web-ext": "^8.9.0"
+  }
+}

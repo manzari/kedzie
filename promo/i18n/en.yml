@@ -1,0 +1,139 @@
+code: en
+label: English
+short: EN
+
+meta:
+  description: Kedzie is a browser extension for Firefox, Chrome and Edge. It shows which public lists a journal appears on, such as DOAJ and MEDLINE, with each list's name and date, flags articles recorded as retracted, and marks the references on a page. Pages are checked on your device.
+  tagline: "Kedzie: see which public lists a journal is on, and which references are retracted."
+
+nav:
+  features: Features
+  webapp: Screenshots
+  download: Download
+  language_switch_aria: Switch language
+
+hero:
+  title: "See which lists a journal is on, before you cite it."
+  subtitle: "Kedzie is a browser extension for Firefox, Chrome and Edge. Click its toolbar button on an article or journal page and it names the public lists the journal appears on, with each list's date, and tells you if the article is recorded as retracted. It marks the references on a page the same way."
+  web_screenshot:
+    icon: "fas fa-list-check"
+    label: "A reference list with a marker after each reference and the sources for one of them"
+    image: "/assets/images/citations.webp"
+
+features:
+  tag: "Features"
+  title: "What the lists say, with the source next to it"
+  subtitle: "Kedzie reports list entries. It does not rate journals, and it shows you where each result comes from."
+  items:
+    - icon: "fas fa-list-check"
+      title: "Four results, each with its source"
+      description: "Listed: the journal is on a whitelist. Flagged: a retraction notice or a blacklist entry. Disputed: the lists disagree. Unknown: on none of the enabled lists. Every result names the list and its date."
+    - icon: "fas fa-quote-right"
+      title: "Marks the references on a page"
+      description: "Press Scan citations and each reference that carries a DOI, a PubMed ID or a journal link gets a small marker. Hover or focus it to see the sources. Tested on Wikipedia articles, PubMed result lists and news articles."
+    - icon: "fas fa-rotate-left"
+      title: "Retractions"
+      description: "An article recorded as retracted in the Retraction Watch database is flagged with the date of the notice, whatever lists its journal is on."
+    - icon: "fas fa-book-open"
+      title: "The lists"
+      description: "This version includes DOAJ, the journals currently indexed in MEDLINE, and the Retraction Watch database. It does not include a blacklist yet. Each list can be switched off in the settings, and the data is renewed with each update of the extension."
+    - icon: "fas fa-laptop"
+      title: "Checked on your device"
+      description: "The page you are on is checked against a list stored in the extension. Its address is never sent. Only DOIs and PubMed IDs leave your browser, straight to Crossref or PubMed to look up the journal; there is no Kedzie server in between, so those services see your IP address. Lookup results are cached on your device. Matching references by their text is off unless you switch it on. No account, no cookies, no analytics."
+    - icon: "fas fa-plane"
+      title: "Offline mode"
+      description: "One switch stops every network request. Pages are still checked against the list on your device, retractions included."
+    - icon: "fas fa-hand-pointer"
+      title: "Only where you click"
+      description: "By default the extension reads a page only when you click its button on that tab. Scanning every page automatically is optional and asks for access to all sites first."
+    - icon: "fas fa-scale-balanced"
+      title: "Reports, does not rate"
+      description: "Unknown is a normal result: free lists miss many journals. A listed journal can still publish a weak paper. The result tells you what the lists say, not whether a paper is sound."
+    - icon: "fas fa-circle-half-stroke"
+      title: "Readable in light and dark"
+      description: "Each result has a symbol and a word as well as a colour. The popup, the settings and the markers follow your light or dark theme and work with the keyboard."
+
+webapp:
+  tag: "Screenshots"
+  title: "From one page to a whole reference list"
+  subtitle: "The pictures use sample data. Every entry on the example lists and every DOI in them is invented."
+  items:
+    - icon: "fas fa-circle-check"
+      label: "The popup on an article in a journal listed in DOAJ and MEDLINE"
+      image: "/assets/images/popup-listed.webp"
+    - icon: "fas fa-circle-question"
+      label: "The popup on a journal that is on none of the enabled lists"
+      image: "/assets/images/popup-unknown.webp"
+    - icon: "fas fa-circle-xmark"
+      label: "The popup on an article recorded as retracted, with the date of the notice"
+      image: "/assets/images/popup-retracted.webp"
+    - icon: "fas fa-triangle-exclamation"
+      label: "The popup on an invented journal that is on a whitelist and a blacklist"
+      image: "/assets/images/popup-disputed.webp"
+    - icon: "fas fa-moon"
+      label: "Markers on a reference list in dark mode, with the sources for a flagged reference"
+      image: "/assets/images/citations-dark.webp"
+    - icon: "fas fa-sliders"
+      label: "The settings page with a switch for each list"
+      image: "/assets/images/settings.webp"
+
+cta:
+  title: "Get the extension"
+  subtitle: "Kedzie is not in the stores yet. It will be available for Firefox, Chrome and Edge."
+
+store_buttons:
+  webapp:
+    small: "Open the"
+    label: "Web App"
+  appstore:
+    small: "Download on the"
+    label: "App Store"
+  playstore:
+    small: "Get it on"
+    label: "Google Play"
+  fdroid:
+    small: "Get it on"
+    label: "F-Droid"
+  firefox:
+    small: "Get it for"
+    label: "Firefox"
+  chrome:
+    small: "Get it for"
+    label: "Chrome and Edge"
+  source:
+    small: "View the"
+    label: "Source code"
+  contact:
+    small: "Questions?"
+    label: "Get in touch"
+  coming_soon:
+    small: "Stay tuned"
+    label: "Coming soon"
+
+cta_buttons:
+  webapp: "Open the web app"
+  appstore: "Download for iOS"
+  playstore: "Get it on Google Play"
+  fdroid: "Get it on F-Droid"
+  firefox: "Get it for Firefox"
+  chrome: "Get it for Chrome and Edge"
+  source: "View the source code"
+  contact: "Get in touch"
+  coming_soon: "Coming soon"
+
+footer:
+  privacy: "Privacy Policy"
+  terms: "Terms of Service"
+  impressum: "Impressum"
+  contact: "Contact"
+  source: "Source Code"
+  rights: "An independent project, not affiliated with or endorsed by DOAJ, the National Library of Medicine, Retraction Watch or Crossref."
+
+page:
+  last_updated: "Last updated:"
+
+not_found:
+  title: "Page not found"
+  heading: "This page does not exist."
+  subtitle: "The link may be old, or the address was mistyped."
+  back: "Back to the start page"

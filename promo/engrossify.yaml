@@ -1,0 +1,152 @@
+# Tenant config for the engrossify render API; the apppage build posts it to
+# $ENGROSSIFY_URL/api/render and gets the privacy policy and the terms back.
+#
+# Open before the first deploy:
+# - Controller, authority, hosting and mail provider are copied from the
+#   CoolMarks landing page config. Confirm them for this site.
+# - data_flows.backend_app describes the extension. Its texts follow
+#   docs/legal/privacy-policy.md and the code as of 2026-12; recheck them when
+#   the extension changes. engrossify must run a version whose tenant schema
+#   knows backend_app, or the render fails with unrecognized_key.
+# - Since 2026-12-26 there is no Kedzie server (docs/decisions.md A-14): the
+#   extension calls Crossref and NCBI directly. If the build sets INDEX_URL,
+#   the static host behind it sees update checks; add it here once chosen.
+# - Not reviewed by a lawyer.
+
+slug: kedzie
+name: Kedzie
+languages: [en]
+documents: [privacy, terms-of-service]
+audience: both
+last_updated: "2026-12-26"
+
+controller:
+  name: Marco Manzari
+  address:
+    street: c/o COCENTER, Koppoldstr. 1
+    postal_code: "86551"
+    city: Aichach
+    country: DE
+  email: mail@manzari.dev
+  phone: "+49 30 55570662"
+
+supervisory_authority:
+  key: berlin
+
+site:
+  url: https://kedzie.manzari.dev
+  hosting_provider: Hetzner Online GmbH
+  hosting_country: DE
+  fonts_self_hosted: true
+
+data_flows:
+  # Static page: no cookies, no client-side storage, no third-party requests.
+  cookies:
+    enabled: false
+  hosting:
+    enabled: true
+  # Checked against packages/extension/src/background (lookup code,
+  # index-store.ts). The key name backend_app is the schema's; there is no
+  # backend.
+  backend_app:
+    enabled: true
+    platforms: [Firefox, Chrome, Edge]
+    on_device: >-
+      The journal or article on the page you have open is checked inside your
+      browser, against a list that is stored in the extension. The address of
+      the page is not sent anywhere. If a page carries an ISSN, nothing about it
+      leaves your browser.
+    transmitted:
+      - >-
+        The DOI of the article you have open, if the page names a DOI but no
+        ISSN, when you click the toolbar button or have switched on automatic
+        scanning.
+      - >-
+        The DOIs and PubMed IDs of the references on a page, when you press
+        "Scan citations" or have switched on automatic scanning. A DOI
+        identifies an article, so the DOIs sent can show which articles you
+        read. DOIs go to Crossref and PubMed IDs to PubMed, straight from your
+        browser.
+      - >-
+        The text of references that carry no DOI, up to 1,000 characters each,
+        only if you have switched on matching by text in the settings and a
+        scan runs. It goes to Crossref, straight from your browser.
+      - >-
+        Only if the version of the extension you use has an update address
+        set: a request without content that asks whether a newer list is
+        available, about once a week and when you press "Check for updates".
+        It goes to the file host of that address.
+    server_storage: >-
+      We run no server for the extension and receive none of this data. The
+      services named below receive your requests directly from your browser
+      and therefore see your IP address, as any website does. The requests
+      carry no cookie, no referrer and no user ID. The extension keeps the
+      result of a lookup (journal, ISSN, publisher, retraction notices) on
+      your device for up to 30 days, and for one day if nothing was found, so
+      that the same question need not be asked twice. The text of a reference
+      is kept only as a one-way hash. This cache never leaves your device.
+    forwarded_to:
+      - "Crossref (Publishers International Linking Association, Inc., USA): receives the DOIs and the text of references from your browser"
+      - "PubMed at the U.S. National Library of Medicine / NCBI (USA): receives the PubMed IDs from your browser"
+    switch_off: >-
+      Offline mode in the settings stops every request; pages
+      are then still checked against the list on your device. Scanning of
+      citations and matching by text can each be switched off on their own.
+    permissions:
+      - "Active tab and scripting: read the journal details and references of the page on which you click the toolbar button."
+      - "Storage: keeps your settings, the result for each open tab and the date of the last update check in your browser."
+      - "Unlimited storage: keeps the list of journals and retraction notices on your device."
+      - "Alarms: schedule the weekly check for a newer list."
+      - "Access to api.crossref.org and eutils.ncbi.nlm.nih.gov (and the update address, if set): look up the DOIs, PubMed IDs and reference texts listed above and download list updates."
+      - "Access to all websites: requested only if you choose automatic scanning in the settings, and given up again when you switch back."
+
+# No sign-up.
+user_accounts:
+  enabled: false
+
+processors:
+  - name: Hetzner Online GmbH
+    purpose: Hosting of the landing page (server logs)
+    country: DE
+    avv_url: https://www.hetzner.com/AV/DPA_de.pdf
+  - name: Migadu-Mail GmbH
+    purpose: Hosting of our mailbox (emails you send us)
+    country: CH
+    avv_url: https://migadu.com/privacy/
+
+# Switzerland is covered by an EU adequacy decision.
+third_country_transfers:
+  enabled: true
+  recipients:
+    - name: Migadu-Mail GmbH
+      country: CH
+      adequacy: true
+
+retention:
+  server_logs_days: 14
+
+art21_objection:
+  applicable: true
+  contact: mail@manzari.dev
+
+terms:
+  service_description: >-
+    Kedzie is a free browser extension for Firefox, Chrome and Edge.
+    For the journal or article on a web page, and for the references on it,
+    it shows which public lists the journal appears on (for example DOAJ and
+    MEDLINE) and whether an article is recorded as retracted in the
+    Retraction Watch database, each with the name and date of the list. The
+    page the user is on is checked in the browser against a list stored in
+    the extension. To identify the journal behind a DOI or PubMed ID, and,
+    if the user has switched this on, behind the text of a reference, the
+    extension sends these directly from the user's browser to Crossref
+    and PubMed (U.S. National Library of Medicine). Kedzie operates no
+    server for this. The extension has no user accounts. It reports
+    what the lists say on their stated date and makes no statement of its own
+    about the quality of a journal, a publisher or a paper; the lists can be
+    incomplete or out of date. Kedzie is an independent project and is
+    not affiliated with or endorsed by the maintainers of these lists.
+  # No price and no account, so no withdrawal clause and no order step.
+  free_of_charge: true
+  governing_law: DE
+  jurisdiction: Berlin
